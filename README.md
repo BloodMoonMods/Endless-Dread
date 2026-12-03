@@ -4,7 +4,7 @@
 
 Not an overhaul. It doesn't reskin or replace the game. It just keeps adding a ton of new stuff on top of it.
 
-> ⚠️ **Early version (0.11.0).** A lot more is coming.
+> ⚠️ **Early version (0.13.0).** A lot more is coming.
 
 ---
 
@@ -15,6 +15,8 @@ Not an overhaul. It doesn't reskin or replace the game. It just keeps adding a t
 - **8 sticky grenades**: breaching charges, zombie killers, sticky flashes and more
 - **Bingo Booms** magazines that teach you to craft them all
 - **Bomb Tactics Vol 1-7** books
+- **Carl, your mutated lumberjack helper:** he follows you, guards, loots, gathers wood, stone and ore, repairs your base and fights for you. He levels up 6 skills, holds your stuff and roars to pull zombies onto himself (Z). Craft **Carl's Notepad** (5 paper) to boss him around.
+- **8 backpacks** from 20 to 240 slots, shown right beside your inventory
 - **15-slot toolbelt**
 - **Bigger backpack:** 72 slots, up to 120 with pocket mods
 
