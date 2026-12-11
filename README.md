@@ -5,7 +5,7 @@ h
 
 Not an overhaul. It doesn't reskin or replace the game. It just keeps adding a ton of new stuff on top of it.
 
-> ⚠️ **Early version (0.14.0 "Ho Ho Ho").** A lot more is coming.
+> ⚠️ **Early version (0.15.0 "Carl's Big Brain").** A lot more is coming.
 
 ---
 
@@ -16,7 +16,12 @@ Not an overhaul. It doesn't reskin or replace the game. It just keeps adding a t
 - **8 sticky grenades**: breaching charges, zombie killers, sticky flashes and more
 - **Bingo Booms** magazines that teach you to craft them all
 - **Bomb Tactics Vol 1-7** books
-- **Carl, your mutated lumberjack helper:** he follows you, guards, loots, gathers wood, stone and ore, repairs your base and fights for you. He levels up 6 skills, holds your stuff and roars to pull zombies onto himself (Z). Craft **Carl's Notepad** (5 paper) to boss him around.
+- **Carl, your mutated lumberjack helper:** he follows you, guards, loots, gathers anything (even digging to ore underground), hunts, farms, clears land, repairs and upgrades your base, and fights for you. He opens doors, walks around water, wears armor you give him and roars to pull zombies onto himself (Z). Craft **Carl's Notepad** (5 paper) to boss him around.
+  - **Carl's Skill Tree:** earn points from milestones and kills, then spend them on 13 skills
+  - **Carl's GPS:** see Carl on your map and compass
+- **Box of Fire:** a super Molotov whose fire burns down anything built, even concrete
+- **Your Own Shop:** customers buy from your vending machines, at least 3 sales a day
+- **Butcher zombies** with a knife for Rotting Flesh
 - **8 backpacks** from 20 to 240 slots, shown right beside your inventory
 - **🎄 Christmas:**
   - Christmas cookies, gingerbread men, candy canes, hot cocoa and eggnog, each with its own power-up
